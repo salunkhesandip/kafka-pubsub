@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.cleancoders.kafkapubsub.consumer.AuditConsumerTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-04-27T02:24:27.941Z" hostname="SANDIP-PC01" time="1.332">
+  <properties/>
+  <testcase name="handleEmployeeCreated_processesEventWithoutException()" classname="com.cleancoders.kafkapubsub.consumer.AuditConsumerTest" time="1.299"/>
+  <testcase name="handleEmployeeCreated_handlesMultipleEventsSequentially()" classname="com.cleancoders.kafkapubsub.consumer.AuditConsumerTest" time="0.021"/>
+  <system-out><![CDATA[2026-04-26T21:24:29.092-05:00  INFO 3172 --- [kafka-pubsub] [    Test worker] c.c.kafkapubsub.consumer.AuditConsumer   : [AUDIT] Event received — type='EMPLOYEE_CREATED', eventId='evt-001', employeeId='emp-001', occurredAt='2026-04-27T02:24:28.582388700Z'
+2026-04-26T21:24:29.096-05:00 DEBUG 3172 --- [kafka-pubsub] [    Test worker] c.c.kafkapubsub.consumer.AuditConsumer   : [AUDIT] (stub) audit record written: EmployeeCreatedEvent[eventId=evt-001, eventType=EMPLOYEE_CREATED, occurredAt=2026-04-27T02:24:28.582388700Z, employeeId=emp-001, name=Alice Smith, email=alice@example.com, department=Engineering]
+2026-04-26T21:24:29.117-05:00  INFO 3172 --- [kafka-pubsub] [    Test worker] c.c.kafkapubsub.consumer.AuditConsumer   : [AUDIT] Audit record written for eventId='evt-001'
+2026-04-26T21:24:29.265-05:00  INFO 3172 --- [kafka-pubsub] [    Test worker] c.c.kafkapubsub.consumer.AuditConsumer   : [AUDIT] Event received — type='EMPLOYEE_CREATED', eventId='evt-A', employeeId='emp-A', occurredAt='2026-04-27T02:24:29.261034100Z'
+2026-04-26T21:24:29.266-05:00 DEBUG 3172 --- [kafka-pubsub] [    Test worker] c.c.kafkapubsub.consumer.AuditConsumer   : [AUDIT] (stub) audit record written: EmployeeCreatedEvent[eventId=evt-A, eventType=EMPLOYEE_CREATED, occurredAt=2026-04-27T02:24:29.261034100Z, employeeId=emp-A, name=Bob, email=bob@example.com, department=HR]
+2026-04-26T21:24:29.266-05:00  INFO 3172 --- [kafka-pubsub] [    Test worker] c.c.kafkapubsub.consumer.AuditConsumer   : [AUDIT] Audit record written for eventId='evt-A'
+2026-04-26T21:24:29.269-05:00  INFO 3172 --- [kafka-pubsub] [    Test worker] c.c.kafkapubsub.consumer.AuditConsumer   : [AUDIT] Event received — type='EMPLOYEE_CREATED', eventId='evt-B', employeeId='emp-B', occurredAt='2026-04-27T02:24:29.261034100Z'
+2026-04-26T21:24:29.270-05:00 DEBUG 3172 --- [kafka-pubsub] [    Test worker] c.c.kafkapubsub.consumer.AuditConsumer   : [AUDIT] (stub) audit record written: EmployeeCreatedEvent[eventId=evt-B, eventType=EMPLOYEE_CREATED, occurredAt=2026-04-27T02:24:29.261034100Z, employeeId=emp-B, name=Carol, email=carol@example.com, department=Finance]
+2026-04-26T21:24:29.270-05:00  INFO 3172 --- [kafka-pubsub] [    Test worker] c.c.kafkapubsub.consumer.AuditConsumer   : [AUDIT] Audit record written for eventId='evt-B'
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
