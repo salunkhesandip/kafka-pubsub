@@ -1,8 +1,8 @@
 # Version catalog for centralized dependency versions
 
 [versions]
-springboot = "4.0.5"
-springdoc  = "3.0.0"
+springboot = "4.1.0"
+springdoc  = "3.0.3"
 
 [libraries]
 springBootBom               = { module = "org.springframework.boot:spring-boot-dependencies",        version.ref = "springboot" }
